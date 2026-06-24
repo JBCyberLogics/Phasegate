@@ -1,0 +1,42 @@
+{
+  "name": "phasegate-vscode",
+  "displayName": "PhaseGate",
+  "description": "Inline hallucination firewall for phase-locked AI development.",
+  "version": "1.0.0",
+  "publisher": "phasegate",
+  "engines": {
+    "vscode": "^1.92.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["onStartupFinished", "onCommand:phasegate.verify", "onCommand:phasegate.status"],
+  "main": "./dist/extension.js",
+  "scripts": {
+    "compile": "tsc -p ./",
+    "test": "npm run compile"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "phasegate.verify",
+        "title": "PhaseGate: Verify Current File"
+      },
+      {
+        "command": "phasegate.status",
+        "title": "PhaseGate: Show Status"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "phasegate.contracts",
+          "name": "PhaseGate Contracts"
+        }
+      ]
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/vscode": "^1.92.0",
+    "typescript": "^5.7.0"
+  }
+}

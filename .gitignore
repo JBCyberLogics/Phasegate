@@ -1,0 +1,7 @@
+/cli/target/
+/extension/node_modules/
+/extension/dist/
+/daemon/dist/
+*.vsix
+*.tar.gz
+.DS_Store

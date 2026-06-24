@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "phasegate:lint": "phasegate lint",
+    "phasegate:check-ready": "phasegate phasegate:check-ready",
+    "phasegate:doctor": "phasegate doctor"
+  },
+  "devDependencies": {
+    "phasegate": "^0.160.21"
+  }
+}

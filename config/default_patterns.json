@@ -1,0 +1,19 @@
+{
+  "forbidden": [
+    {
+      "pattern": "execute\\(.*SELECT",
+      "message": "Use repository pattern instead of raw SQL",
+      "severity": "error"
+    },
+    {
+      "pattern": "import.*from.*future",
+      "message": "No forward references to files not yet created",
+      "severity": "error"
+    },
+    {
+      "pattern": "TODO|FIXME|HACK",
+      "message": "No placeholder markers in locked phases",
+      "severity": "warning"
+    }
+  ]
+}

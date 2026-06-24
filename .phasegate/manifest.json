@@ -1,0 +1,307 @@
+{
+  "version": "0.160.21",
+  "installedAt": "2026-06-24T20:12:54.718Z",
+  "entries": [
+    {
+      "path": "phasegate.config.json",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:f5707ce136e1d177324667063eec9e27e9fc5bf91f175cc003813f9ce9d281ff",
+      "deployedAt": "2026-06-24T20:12:54.721Z"
+    },
+    {
+      "path": ".claude/settings.json",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:2191d75a30518529263b8258876b657d92db82a630000a38d92fc8744e2de03f",
+      "deployedAt": "2026-06-24T20:12:54.723Z"
+    },
+    {
+      "path": "CLAUDE.md",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:6d98673ab56349f69bb00b575f69dbe56f93a009da5920fb1ed01cedd6cefbcd",
+      "deployedAt": "2026-06-24T20:12:54.725Z"
+    },
+    {
+      "path": ".codex/hooks.json",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:30077c8bc7e8f72ae7b5b88f36814fb265ae1c0d1109330a945934cece8c34eb",
+      "deployedAt": "2026-06-24T20:12:54.726Z"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:469bd74f84f08dd0d4f37494ab7e1dfbe488a3c4992f520f0d049ab742072345",
+      "deployedAt": "2026-06-24T20:12:54.728Z"
+    },
+    {
+      "path": ".husky/pre-commit",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:536e67764acbf32c459ec172eeb9013781380d73e23d19cee4d3a17b72acefd1",
+      "deployedAt": "2026-06-24T20:12:54.729Z"
+    },
+    {
+      "path": ".husky/commit-msg",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:2486fc526c4e07d9b01440c9860831ec25c4774641477b576f1c7b3a8aa03493",
+      "deployedAt": "2026-06-24T20:12:54.732Z"
+    },
+    {
+      "path": ".husky/pre-push",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:24f58e9a45922fa9dbc3a26dc3ac09a6215ba1987239be45862ae7747900ae8c",
+      "deployedAt": "2026-06-24T20:12:54.737Z"
+    },
+    {
+      "path": ".github/workflows/phasegate-aidlc-gate.yml",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:04cf89b893dfe137ae5ecd1848f74b8ecc1708311f3ab0366c921da2b4ca3fb6",
+      "deployedAt": "2026-06-24T20:12:54.738Z"
+    },
+    {
+      "path": "package.json",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:6981b28e1c0726ade5ca1e32834f0fee495f84c3686699ba2062c4d8223f1462",
+      "deployedAt": "2026-06-24T20:12:54.740Z"
+    },
+    {
+      "path": "skills/.harness-version",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:91bab3f47a34fa3203005e41d5d5eb32f9184b6389006488ff65a033a14b5872",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/cascade-updater",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:9fc7e74034acac65bc22084ed80f608909ba2a2fb7d4c6e7cdb5be9234c8a28e",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/codebase-mapper",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:dc22746ef2b5b7ee2c983547a1bdeabd1dd1ea9247f3a9c18dea3525c6ee636e",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/codex-delegator",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:3580dcd6aa76536569669587661a059970c3617a6995e4197d5f2b3c5b9a01f9",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/consistency-checker",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:7c9f04a08a97a2930612fcc40e90ce058920846e27ba05a916d11aa7e03a3811",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/doc-freshness-checker",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:c8d5d49fcd23baa1fae66d804bf8d9670e102604ec657738033137040d6f360a",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/domain-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:52db31b1686b478bb8403053e71e8705bf31372478a997345b95b7cc187cb357",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/engineering-perspective",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:e31503b5285d48f969d6a1dbcede5f74d8503b77c80dad028f8f44fe53348762",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/environment-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:e657bf5fa974e24366c642f3693bfb4371cd1d717ef2599b967cc9f18e618be1",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/implementation-planner",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:b9dbc8aedbc481dfc2b8518164943651ac8e2f28fbfe0713f8600b93ea254486",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/implementation-readiness-checker",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:e346bd4e7eb2ea0f89bb216b5131ff1a61242ce14357e75014c2910995d58ba4",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/it-test-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:ec4e2e697cf2f830b718ea4f2b4aaf1bb47ea49177b0d1421c6178adec15cbae",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/it-test-logic-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:4ab2a2566253d9d0ea35eeffc347bc9a6fd32910e4b041df50315f2aaa38c190",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/logical-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:166774e2a7562ed061a23cd3334548059874e7012215ac58713d5f08464617cd",
+      "deployedAt": "2026-06-24T20:12:54.849Z"
+    },
+    {
+      "path": "skills/mock-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:21b8e330ef7216e6675be6eae6a128671490a4cb94be746f81bc2f80f4b55b16",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/phasegate-config-doctor",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:52989aadf966be6ffc48f81424f6e1f6a142ed6f8e6d278be7a389d13746ed8c",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/phasegate-toolkit-guide",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:deeede1d9cb872de78eed77bbd858b9d0c977b6c8af18d9a43f55f6325f70085",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/pointer-validator",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:db327d6645bd94e6b9079a7f036dd867e77401c9d2cd88f6163d3cff207d11df",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/product-architect",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:e3d62c688916d59c4f0cc9f3b46a7f2ec87f93f92fdd26c3f20393a13f5ca033",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/quick-implementor",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:11bdf97ff17831e4aa98deabb8595a772845ab5d9ef8f06a549e199bca263891",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/scenario-test-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:f9ad0691236c9aab7a4ab98749606349bb67315f68fcddbac13d39bf1a73433b",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/scenario-test-logic-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:da3a20cf28551a0c492fef95921063db9747fb97f4f7fdf286e6f7de72185165",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/skill-creator",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:41c72e3bd1f49b8ee21345fd9b721b16458eeb3b5eb7facc58a65fb68a056248",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/story-implementor",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:edfc57ed68d62ddb1914b4de04260fffbbc170fdbcd0f2f06ed9ecdf449a5137",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/story-mapper",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:df73b1a1114a5d00a387b7fc68c81c668b6ecf526dbf08f562c9fa663b6315ef",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/story-writer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:73f13c074badc490667ed844b11cf056c62e9e5cce9effd86f941805931307ce",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/test-coverage-checker",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:b57754aecfe3cca29361a5cdbfbbf02e8d18ca30581560f25ef86e14af54e035",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/uiux-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:8e728845e7af387251161af7908f05a54217c68616177d7b4aa9922eedd0ef6d",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/unit-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:45c5e7e31530b414062bfca65251e332d8461269ea001270f70c31cf3d852594",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/unit-test-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:632f85331cd417475027b3c77675d10c8e5139515e2218404a8a5a7c28d9d4ae",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": "skills/unit-test-logic-designer",
+      "mode": "created",
+      "block": null,
+      "hash": "sha256:f551ed99f31a79049be9f64d23aeb84c21b80fa1f0b9e11e278739755bae3cea",
+      "deployedAt": "2026-06-24T20:12:54.850Z"
+    },
+    {
+      "path": ".claude/skills",
+      "mode": "symlink",
+      "block": null,
+      "hash": "sha256:c1aefaccb300698f4b7ae764e1fa857f93c0609ba47b078e4806d926f289c23b",
+      "deployedAt": "2026-06-24T20:12:54.852Z"
+    },
+    {
+      "path": ".codex/skills",
+      "mode": "symlink",
+      "block": null,
+      "hash": "sha256:c1aefaccb300698f4b7ae764e1fa857f93c0609ba47b078e4806d926f289c23b",
+      "deployedAt": "2026-06-24T20:12:54.852Z"
+    }
+  ]
+}
